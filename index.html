@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Shopping Cart Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <element class="flex flex flex-col flex lg:flex-row" id = "shopping-cart-container">
+        <element id = "products-container">
+          <div class= "card">
+            <h2 class= " text-xl">Kimbo</h2>
+            <element class="quantity">7</element>
+            <element class ="price">250</element>
+            <button class="bg-red-400 remove-button hover:bg-red-300">Remove</button>
+          </div>
+          <div class="card">
+            <h2 class= "text-xl">laptop</h2>
+            <element class="quantity">8</element>
+            <element class ="price">980</element>
+            <button class="bg-red-500 remove-button hover:bg-red-600">Remove</button>
+          </div>
+      </element>
+      <element class="rounded border" id= "order-summary-container">
+        <h2 class="text-sm">Order Summary</h2>
+        <element class= "font-bold text-sm" id="total">Total:</element>
+        <element id ="total-amount">Total Amount</element>
+        <a class="text-center bg-blue-400 hover:bg-blue-100" href="#">Checkout</a>
+      </element>
+    </element>             
+
+  </body>
+</html>
